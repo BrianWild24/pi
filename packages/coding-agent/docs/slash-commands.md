@@ -54,7 +54,7 @@ Review a session before exporting or sharing it. Sessions can contain prompts, t
 
 ## Commands added by resources
 
-- Extensions can register commands with their own arguments and completion behavior.
+- Extensions can register commands with their own arguments and completion behavior. For example, `examples/extensions/todo-comments.ts` adds `/todos` to list TODO and FIXME comments.
 - Each prompt template is available under its template name.
 - Skills are available as `/skill:name` when skill commands are enabled.
 
