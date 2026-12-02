@@ -4,6 +4,7 @@
 
 ### Added
 
+- Added a built-in `/todos` command that lists `TODO` and `FIXME` comments under the working directory, up to 50 entries. An extension that registers `/todos`, such as `examples/extensions/todo.ts`, replaces it instead of both commands becoming `/todos:1` and `/todos:2`. Disable it with `-builtin:todos`.
 - Added MCP `2026-07-28`, the stateless revision. Pi still starts every connection with `initialize`, so existing servers work as before. Servers that reject `initialize` are spoken to with `2026-07-28`, and their tool list changes are followed with `subscriptions/listen`; a stdio server that exits or refuses `server/discover` after rejecting `initialize` is started once more. `"protocol": "2026-07-28"` in `mcp.json` uses it with servers that speak both revisions. See [Protocol versions](docs/mcp.md#protocol-versions). Based on [#12479](https://github.com/earendil-works/pi/pull/12479) by [@dmmulroy](https://github.com/dmmulroy) ([#10416](https://github.com/earendil-works/pi/issues/10416))
 
 ### Fixed
