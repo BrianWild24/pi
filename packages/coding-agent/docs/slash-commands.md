@@ -54,7 +54,7 @@ Review a session before exporting or sharing it. Sessions can contain prompts, t
 
 ## Commands added by resources
 
-- Extensions can register commands with their own arguments and completion behavior.
+- Extensions can register commands with their own arguments and completion behavior. See the [extension examples](../examples/extensions/README.md) for commands such as `/todos`.
 - Each prompt template is available under its template name.
 - Skills are available as `/skill:name` when skill commands are enabled.
 

@@ -79,6 +79,7 @@ For isolation setup and limitations, see [Run Pi in an isolated environment](../
 | `interactive-shell.ts` | Run interactive commands (vim, htop) with full terminal via `user_bash` hook |
 | `inline-bash.ts` | Expands `!{command}` patterns in prompts via `input` event transformation |
 | `input-transform-streaming.ts` | Skips expensive input preprocessing for mid-stream steering via `streamingBehavior` |
+| `todo-comments.ts` | Adds `/todos [todo\|fixme]` to list TODO/FIXME comments in the working directory via `ctx.ui.select()`. Conflicts with the `/todos` command from `todo.ts`, so load only one of them |
 
 ### Git Integration
 
