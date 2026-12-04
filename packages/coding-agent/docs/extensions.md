@@ -3306,6 +3306,7 @@ All examples in [examples/extensions/](../examples/extensions/).
 | `send-user-message.ts` | Inject user messages | `registerCommand`, `sendUserMessage` |
 | `reload-runtime.ts` | Reload command and LLM tool handoff | `registerCommand`, `ctx.reload()`, `on("agent_settled")`, `sendUserMessage` |
 | `shutdown-command.ts` | Graceful shutdown command | `registerCommand`, `shutdown()` |
+| `todo-comments.ts` | List TODO and FIXME comments via `git grep` (`/todos`, clashes with `todo.ts`) | `registerCommand`, `getArgumentCompletions`, `exec`, `ui.select` |
 | **Events & Gates** |||
 | `permission-gate.ts` | Block dangerous commands | `on("tool_call")`, `ui.select` |
 | `project-trust.ts` | Decide or defer project trust from a user/global or CLI extension | `on("project_trust")`, trust UI, required trust result |
