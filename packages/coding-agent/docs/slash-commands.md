@@ -47,10 +47,15 @@ Review a session before exporting or sharing it. Sessions can contain prompts, t
 |---|---|
 | `/trust` | Save a project trust decision for future Pi processes |
 | `/mcp` | Manage MCP servers: sign in, reconnect, enable or disable, and change exposure |
+| `/todos [todo|fixme]` | List TODO and FIXME comments found in the repository |
 | `/reload` | Reload keybindings, extensions, skills, templates, themes, and context files |
 | `/hotkeys` | Show active keyboard shortcuts |
 | `/changelog` | Show changelog entries |
 | `/quit` | Quit Pi |
+
+`/todos` scans the working directory (files git does not ignore, skipping `.git`, `node_modules`, `dist`, binary files and files over 1 MiB) and prints `path:line KIND text` grouped by file. The `todo` or `fixme` argument limits the list to one kind. The output is capped at 500 matches.
+
+The `todo.ts` example extension also registers `/todos`, for its session todo list. When both are loaded, the example's command keeps the name `/todos` and the built-in one is left out (with a warning at startup). Disable or remove the example to use the built-in command.
 
 ## Commands added by resources
 
