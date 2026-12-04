@@ -3371,6 +3371,7 @@ All examples in [examples/extensions/](../examples/extensions/).
 | `bookmark.ts` | Bookmark entries for /tree | `setLabel` |
 | **Misc** |||
 | `commands.ts` | List available slash commands | `getCommands` |
+| `todo-comments.ts` | `/todos` lists TODO/FIXME comments via `git grep` (same command name as `todo.ts`, load only one) | `registerCommand`, `exec`, `ui.select` |
 | `dynamic-resources/` | Add skills, prompts, and themes at runtime | `on("resources_discover")` |
 | `inline-bash.ts` | Expand inline `!{command}` in user prompts | `on("input")`, `exec` |
 | `bash-spawn-hook.ts` | Adjust bash command, cwd, and env before execution | `createBashTool`, `spawnHook` |
