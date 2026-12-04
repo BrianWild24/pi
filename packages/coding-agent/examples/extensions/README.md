@@ -74,6 +74,7 @@ For isolation setup and limitations, see [Run Pi in an isolated environment](../
 | `overlay-test.ts` | Test overlay compositing with inline text inputs and edge cases |
 | `overlay-qa-tests.ts` | Comprehensive overlay QA tests: anchors, margins, stacking, overflow, animation |
 | `doom-overlay/` | DOOM game running as an overlay at 35 FPS (demonstrates real-time game rendering) |
+| `todo-comments.ts` | `/todos [todo\|fixme]` lists TODO and FIXME comments from `git grep` in a selector. Conflicts with `todo.ts` (and `plan-mode/`), which also register `/todos`: when loaded together pi numbers them `/todos:1`, `/todos:2` |
 | `shutdown-command.ts` | Adds `/quit` command demonstrating `ctx.shutdown()` |
 | `reload-runtime.ts` | Adds `/reload-runtime` and `reload_runtime` tool showing safe reload flow |
 | `interactive-shell.ts` | Run interactive commands (vim, htop) with full terminal via `user_bash` hook |
