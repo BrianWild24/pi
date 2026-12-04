@@ -31,7 +31,7 @@ For isolation setup and limitations, see [Run Pi in an isolated environment](../
 
 | Extension | Description |
 |-----------|-------------|
-| `todo.ts` | Todo list tool + `/todos` command with custom rendering and state persistence |
+| `todo.ts` | Todo list tool + `/todos` command with custom rendering and state persistence (`/todos` lists agent todo-tool items, not code comments; see `todo-comments.ts`) |
 | `hello.ts` | Minimal custom tool example |
 | `question.ts` | Demonstrates `ctx.ui.select()` for asking the user questions with custom UI |
 | `questionnaire.ts` | Multi-question input with tab bar navigation between questions |
@@ -79,6 +79,7 @@ For isolation setup and limitations, see [Run Pi in an isolated environment](../
 | `interactive-shell.ts` | Run interactive commands (vim, htop) with full terminal via `user_bash` hook |
 | `inline-bash.ts` | Expands `!{command}` patterns in prompts via `input` event transformation |
 | `input-transform-streaming.ts` | Skips expensive input preprocessing for mid-stream steering via `streamingBehavior` |
+| `todo-comments.ts` | Adds `/todo-comments` to list TODO and FIXME comments found under the working directory |
 
 ### Git Integration
 
