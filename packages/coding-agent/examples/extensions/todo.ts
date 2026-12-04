@@ -3,7 +3,7 @@
  *
  * This extension:
  * - Registers a `todo` tool for the LLM to manage todos
- * - Registers a `/todos` command for users to view the list
+ * - Registers a `/todo-list` command for users to view the list
  *
  * State is stored in tool result details (not external files), which allows
  * proper branching - when you branch, the todo state is automatically
@@ -35,7 +35,7 @@ const TodoParams = Type.Object({
 });
 
 /**
- * UI component for the /todos command
+ * UI component for the /todo-list command
  */
 class TodoListComponent {
 	private todos: Todo[];
@@ -287,12 +287,12 @@ export default function (pi: ExtensionAPI) {
 		},
 	});
 
-	// Register the /todos command for users
-	pi.registerCommand("todos", {
+	// Register the /todo-list command for users. Not /todos: Pi's built-in /todos lists TODO and FIXME comments.
+	pi.registerCommand("todo-list", {
 		description: "Show all todos on the current branch",
 		handler: async (_args, ctx) => {
 			if (ctx.mode !== "tui") {
-				ctx.ui.notify("/todos requires interactive mode", "error");
+				ctx.ui.notify("/todo-list requires interactive mode", "error");
 				return;
 			}
 
